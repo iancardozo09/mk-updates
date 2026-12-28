@@ -1,8 +1,8 @@
 {
-    "versionCode":  371,
-    "versionName":  "2.2.7",
-    "url":  "https://github.com/iancardozo09/mk-updates/releases/download/v2.2.7/MK_PRO_v2.2.7.apk",
-    "sha256":  "45a6c4a2c8320c15dd5439e9ebfb746b76be9196f9ce89cb8025143535c3556c",
+    "versionCode":  381,
+    "versionName":  "2.2.8",
+    "url":  "https://github.com/iancardozo09/mk-updates/releases/download/v2.2.8/MK_PRO_v2.2.8.apk",
+    "sha256":  "9515c570b435587efd124ff026f4ddeb691d459b219bfb76ab7eb823e171d8b9",
     "obrigatoria":  true,
     "notas":  ""
 }
